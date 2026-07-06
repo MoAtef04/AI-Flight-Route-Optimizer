@@ -124,26 +124,42 @@ These files allow the Gradio app to run inference directly without retraining th
 
 ---
 
-## 🏆 Model Performance
+## 🏆 Dynamic Model Performance & Selection
 
-The generated artifacts were trained from the notebook workflow using the available route-segment data and fallback estimated weather.
+The project does not depend on a single fixed machine learning model.  
+Instead, it trains and evaluates multiple regression models, then selects the most suitable model based on the current dataset, engineered features, and evaluation metrics.
 
-| Target | Best Model | Selection Metric |
-|---|---|---|
-| Flight Time | Random Forest | Lowest RMSE |
-| Fuel Proxy | Random Forest | Lowest RMSE |
+Because the system uses dynamic online weather features retrieved from external APIs, the best-performing model may change depending on the available weather data, route conditions, and feature values at runtime.
 
-Detailed metrics are stored in:
+### Models Tested
+
+The system compares four machine learning regression models:
+
+| Model | Purpose |
+|---|---|
+| Linear Regression | Baseline regression model |
+| Random Forest Regressor | Non-linear ensemble model |
+| Gradient Boosting Regressor | Boosting-based regression model |
+| XGBoost Regressor | Advanced gradient boosting model |
+
+### Evaluation Metrics
+
+The models are evaluated using regression metrics:
+
+| Metric | Description |
+|---|---|
+| MAE | Measures the average absolute prediction error |
+| RMSE | Penalizes larger prediction errors and is used for model comparison |
+| R² Score | Measures how well the model explains the variance in the target values |
+
+### Dynamic Best Model Selection
+
+The best model is selected dynamically based on evaluation results, mainly using the lowest RMSE value.
 
 ```text
-models/model_metrics.json
-reports/model_results.csv
-```
-
-> `fuel_proxy` is an estimated route-cost proxy, not certified real aircraft fuel burn.
+Best Model = model with the lowest RMSE on the evaluated data
 
 ---
-
 
 ## ✈️ Aircraft Profiles
 

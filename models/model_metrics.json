@@ -1,0 +1,53 @@
+{
+  "best_time_model": "Random Forest",
+  "best_fuel_proxy_model": "Random Forest",
+  "model_results": [
+    {
+      "Target": "Time",
+      "Model": "Linear Regression",
+      "MAE": 0.0008202932890874881,
+      "RMSE": 0.0013371377075697226,
+      "R2": 0.9996199814027589
+    },
+    {
+      "Target": "Time",
+      "Model": "Random Forest",
+      "MAE": 0.0003766514131599273,
+      "RMSE": 0.000950907512094022,
+      "R2": 0.9998078107310673
+    },
+    {
+      "Target": "Time",
+      "Model": "Gradient Boosting",
+      "MAE": 0.0006797976617156445,
+      "RMSE": 0.0013655122802744516,
+      "R2": 0.999603681999168
+    },
+    {
+      "Target": "Fuel Proxy",
+      "Model": "Linear Regression",
+      "MAE": 2.005581911893059,
+      "RMSE": 3.5970359255130133,
+      "R2": 0.9964505491422114
+    },
+    {
+      "Target": "Fuel Proxy",
+      "Model": "Random Forest",
+      "MAE": 0.5938726829240552,
+      "RMSE": 2.4363209931898533,
+      "R2": 0.9983716767204592
+    },
+    {
+      "Target": "Fuel Proxy",
+      "Model": "Gradient Boosting",
+      "MAE": 0.9862344741663415,
+      "RMSE": 2.920716348385756,
+      "R2": 0.9976598139823116
+    }
+  ],
+  "training_rows": 4162,
+  "segments": 4162,
+  "graph_nodes": 2097,
+  "graph_edges": 4546,
+  "weather_source": "fallback estimated weather (live API disabled during artifact generation)"
+}

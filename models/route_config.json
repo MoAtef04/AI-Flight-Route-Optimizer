@@ -1,0 +1,11 @@
+{
+  "random_state": 42,
+  "base_true_airspeed_kmh": 800.0,
+  "ai_route_weights": {
+    "distance": 0.1,
+    "time": 0.2,
+    "fuel": 0.4,
+    "weather": 0.25,
+    "congestion": 0.05
+  }
+}

@@ -1,0 +1,4 @@
+id,aircraft_name,aircraft_type,usable_fuel_lbs,reserve_fuel_lbs,taxi_fuel_lbs,extra_fuel_lbs,contingency_fuel_pct,climb_fuel_flow_lbs_per_hr,climb_speed_tas_kts,climb_vert_speed_fpm,cruise_fuel_flow_lbs_per_hr,cruise_speed_tas_kts,descent_fuel_flow_lbs_per_hr,descent_speed_tas_kts,descent_vert_speed_fpm,alternate_speed_kts,alternate_fuel_flow_lbs_per_hr,min_runway_length_ft,is_jet,max_altitude,best_flight_level,endurance_hours
+1,Boeing 737,,25440.0,1510.0,113.0,,5.0,5273.0,368.0,,3016.0,472.0,1448.0,265.0,,,,5000.0,1,"41,000 feet (FL410)",FL350 to FL390,8.44
+2,Carenado C90B King Air,BE9L,2573.0,60.0,8.0,310.0,5.0,700.0,180.0,2000.0,732.0,225.0,368.0,192.0,1000.0,190.0,436.0,500.0,1,"30,000 feet (FL300)",FL160 to FL240,3.52
+3,Boeing 737-8K2 NGX Winglets,B738,46058.0,3200.0,99.0,2000.0,5.0,10954.0,412.0,2071.0,4846.0,464.0,2205.0,335.0,1751.0,314.0,4499.0,0.0,1,"41,000 feet (FL410)",FL340 to FL390,9.5

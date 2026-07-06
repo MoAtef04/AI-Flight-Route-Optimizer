@@ -1,0 +1,10 @@
+gradio
+joblib
+networkx
+numpy
+pandas
+scikit-learn
+folium
+matplotlib
+openpyxl
+requests

@@ -1,0 +1,11 @@
+[
+  "distance_km",
+  "route_bearing",
+  "wind_speed_kmh",
+  "wind_dir_deg",
+  "headwind_kmh",
+  "crosswind_kmh",
+  "effective_speed_kmh",
+  "congestion_proxy",
+  "weather_penalty"
+]
